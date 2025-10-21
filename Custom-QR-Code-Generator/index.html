@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Advanced QR Generator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>Custom QR Code Generator</h1>
+    
+    <input type="text" id="qr-text" placeholder="Enter URL or Text">
+    <label for="style-select">Choose QR Style:</label>
+    <select id="style-select">
+        <option value="classic">Classic Black & White</option>
+        <option value="gradient">Gradient</option>
+        <option value="logo">Logo Centered</option>
+        <option value="fullImage">Full-Image Background</option>
+        <option value="shapes">Shape-Based</option>
+    </select>
+
+    <input type="file" id="logo-upload" accept="image/*">
+    <button id="generate-btn">Generate QR</button>
+
+    <div id="qr-container">
+        <canvas id="qr-canvas"></canvas>
+        <div id="download-container" style="display:none;">
+            <button id="download-btn">Download QR</button>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
